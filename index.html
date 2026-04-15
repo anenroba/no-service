@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio Suspendido</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* Slate 950 */
+        }
+
+        .status-card {
+            background-color: #1e293b; /* Slate 800 */
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-6 text-slate-300">
+
+    <div class="max-w-2xl w-full rounded-3xl p-8 md:p-12 status-card fade-in border border-slate-700/50">
+        
+        <!-- Icon section -->
+        <div class="flex justify-center mb-10">
+            <div class="bg-amber-500/10 p-5 rounded-2xl border border-amber-500/20">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-3xl font-bold text-white mb-4 tracking-tight">Servicio Suspendido</h1>
+            <p class="text-slate-400 leading-relaxed max-w-md mx-auto">
+                El acceso a esta plataforma ha sido restringido. A continuación se detallan las posibles causas administrativas o técnicas.
+            </p>
+        </div>
+
+        <!-- Reasons section -->
+        <div class="space-y-4 border-t border-slate-700/50 pt-10">
+            <h2 class="text-xs font-bold text-slate-500 uppercase tracking-[0.2em] text-center mb-6">Detalles del Estado</h2>
+            
+            <div class="grid gap-4">
+                <!-- Motivo Principal: No Pago -->
+                <div class="flex items-start space-x-4 p-5 rounded-xl bg-slate-900/50 border border-slate-700/30">
+                    <div class="mt-1.5">
+                        <div class="h-2 w-2 rounded-full bg-amber-500 shadow-[0_0_8px_rgba(245,158,11,0.6)]"></div>
+                    </div>
+                    <div>
+                        <h3 class="text-slate-100 font-semibold mb-1">Pendiente de Renovación</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">No se ha detectado el pago correspondiente al último ciclo de facturación. El servicio permanecerá inactivo hasta que se regularice la suscripción del dominio o hosting.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4 p-5 rounded-xl bg-slate-800/30 border border-slate-700/20">
+                    <div class="mt-1.5">
+                        <div class="h-2 w-2 rounded-full bg-slate-600"></div>
+                    </div>
+                    <div>
+                        <h3 class="text-slate-200 font-medium mb-1">Mantenimiento de Infraestructura</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Es posible que el sitio esté atravesando una migración de servidores o una actualización de seguridad obligatoria.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4 p-5 rounded-xl bg-slate-800/30 border border-slate-700/20">
+                    <div class="mt-1.5">
+                        <div class="h-2 w-2 rounded-full bg-slate-600"></div>
+                    </div>
+                    <div>
+                        <h3 class="text-slate-200 font-medium mb-1">Revisión de Cumplimiento</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Suspensión temporal debido a una auditoría de contenidos para cumplir con los nuevos estándares de privacidad internacionales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Info -->
+        <div class="mt-12 text-center text-slate-500 text-xs">
+            <p class="font-medium">SISTEMA DE CONTROL DE ACCESO</p>
+            <p class="mt-2 opacity-60">ID de Incidencia: #ERR-503-SUSPENDED</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
